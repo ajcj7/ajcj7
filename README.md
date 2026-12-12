@@ -1,21 +1,19 @@
 <h1 align="center">Hi 👋, I'm Ajith Kulal</h1>
-<h3 align="center">A passionate full stack web developer from India</h3>
+<h3 align="center">Aspiring AI ML and FDE engineer</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ajcj7&label=Profile%20views&color=0e75b6&style=flat" alt="ajcj7" /> </p>
 
-- 🔭 I’m currently working on **RTMP Project**
+- 🔭 I’m currently working on **FDE related Projects**
 
-- 🌱 I’m currently learning **Blockchain,Java**
+- 🌱 I’m currently learning **AI/ML, Pyhton and FDE**
 
-- 👯 I’m looking to collaborate on **MERN stack**
+- 👯 I’m looking to collaborate on **Data Analytics Projects**
 
-- 🤝 I’m looking for help with **Full stack stack project**
+- 💬 Ask me about **Python and AI/ML**
 
-- 💬 Ask me about **Java and C++**
+- 📫 How to reach me **ajithkulal24x@gmail.com**
 
-- 📫 How to reach me **ajithkulal4848@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Portfolio Website:https://ajith-kulal-portfolio.onrender.com/</h3>
 <p align="left">
 </p>
 
