@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ajcj7&label=Profile%20views&color=0e75b6&style=flat" alt="ajcj7" /> </p>
 
-- 🔭 I’m currently working on **RTMP Project**
+- 🔭 I’m currently working on **AI/ML Projects**
 
 - 🌱 I’m currently learning **Blockchain,Java**
 
