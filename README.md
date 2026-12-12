@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Ajith Kulal</h1>
-<h3 align="center">Aspiring Forward Deployed Engineer </h3>
+<h3 align="center">A passionate full stack web developer from India</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ajcj7&label=Profile%20views&color=0e75b6&style=flat" alt="ajcj7" /> </p>
 
-- 🔭 I’m currently working on **AI/ML Projects**
+- 🔭 I’m currently working on **RTMP Project**
 
 - 🌱 I’m currently learning **Blockchain,Java**
 
@@ -26,12 +26,4 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ajcj7&show_icons=true&locale=en" alt="ajcj7" /></p>
 
-   
- 
-
-
-
-<!---
-ajcj7/ajcj7 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ajcj7&" alt="ajcj7" /></p>
